@@ -1,0 +1,9 @@
+
+{
+  "name": "task-2-file-db",
+  "version": "1.0.0",
+  "main": "example.js",
+  "scripts": {
+    "start": "node example.js"
+  }
+}

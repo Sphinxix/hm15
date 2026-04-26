@@ -1,0 +1,13 @@
+{
+  "name": "task-2-file-db",
+  "version": "1.0.0",
+  "main": "example.js",
+  "scripts": {
+    "start": "ts-node src/test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newspost": [
+    {
+      "title": "Очень очень очень очень очень длинный заголовок который больше 50 символов",
+      "text": "Hello",
+      "genre": "Anime",
+      "isPrivate": "yes",
+      "createDate": "2026-04-16T13:08:04.652Z",
+      "id": 2
+    },
+    {
+      "title": "Valid title",
+      "text": "Valid text",
+      "genre": "Sport",
+      "isPrivate": true,
+      "createDate": "2026-04-16T13:21:27.640Z",
+      "id": 3
+    }
+  ],
+  "user": [
+    {
+      "email": "venya96@gmail.com",
+      "password": "daaad6e5604e8e17bd9f108d91e26afe6281dac8fda0091040a7a6d7bd9b43b5",
+      "id": 1
+    },
+    {
+      "email": "venya961@gmail.com",
+      "password": "daaad6e5604e8e17bd9f108d91e26afe6281dac8fda0091040a7a6d7bd9b43b5",
+      "id": 2
+    },
+    {
+      "email": "user1776610479272@test.com",
+      "password": "2ec624586b14d4d968ce4afd1b738b85714f570ecdd1237bd7937d304df3ea0d",
+      "id": 3
+    },
+    {
+      "email": "user1776610857525@test.com",
+      "password": "2ec624586b14d4d968ce4afd1b738b85714f570ecdd1237bd7937d304df3ea0d",
+      "id": 4
+    },
+    {
+      "email": "user1776613261936@test.com",
+      "password": "2ec624586b14d4d968ce4afd1b738b85714f570ecdd1237bd7937d304df3ea0d",
+      "id": 5
+    },
+    {
+      "email": "user1776613592172@test.com",
+      "password": "2ec624586b14d4d968ce4afd1b738b85714f570ecdd1237bd7937d304df3ea0d",
+      "id": 6
+    },
+    {
+      "email": "user1776613683065@test.com",
+      "password": "2ec624586b14d4d968ce4afd1b738b85714f570ecdd1237bd7937d304df3ea0d",
+      "id": 7
+    },
+    {
+      "email": "user1776613721262@test.com",
+      "password": "2ec624586b14d4d968ce4afd1b738b85714f570ecdd1237bd7937d304df3ea0d",
+      "id": 8
+    }
+  ]
+}

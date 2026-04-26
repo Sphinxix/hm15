@@ -1,0 +1,49 @@
+2026-04-22T12:56:51.362Z [INFO] GET /
+2026-04-22T12:56:51.402Z [INFO] GET /assets/index-HXCXjHtS.js
+2026-04-22T12:56:51.405Z [INFO] GET /assets/index-DHWJk264.css
+2026-04-22T12:56:51.435Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T12:56:51.465Z [INFO] GET /favicon.svg
+2026-04-22T12:56:53.002Z [INFO] GET /
+2026-04-22T12:56:53.024Z [INFO] GET /assets/index-DHWJk264.css
+2026-04-22T12:56:53.025Z [INFO] GET /assets/index-HXCXjHtS.js
+2026-04-22T12:56:53.054Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T12:56:53.056Z [INFO] GET /favicon.svg
+2026-04-22T12:56:59.761Z [INFO] POST /auth/login body={"email":"venya96@gmail.com","password":"12345"}
+2026-04-22T12:56:59.765Z [WARN] ValidationError: Invalid email or password
+2026-04-22T12:57:04.147Z [INFO] POST /auth/login body={"email":"venya96@gmail.com","password":"qwerty"}
+2026-04-22T12:57:04.149Z [WARN] ValidationError: Invalid email or password
+2026-04-22T12:57:21.324Z [INFO] POST /auth/register body={"email":"venya966@gmail.com","password":"12345","confirmPassword":"12345"}
+2026-04-22T12:57:21.356Z [INFO] GET /user
+2026-04-22T12:57:35.041Z [INFO] POST /api/newsposts body={"title":"test","text":"test test test","genre":"Sport","isPrivate":false}
+2026-04-22T12:57:37.951Z [INFO] POST /api/newsposts body={"title":"test","text":"test test test","genre":"Sport","isPrivate":false}
+2026-04-22T12:57:55.519Z [INFO] POST /api/newsposts body={"title":"test","text":"test test test","genre":"Sport","isPrivate":true}
+2026-04-22T13:03:59.263Z [INFO] GET /new
+2026-04-22T13:03:59.304Z [INFO] GET /assets/index-B6GIxCFu.js
+2026-04-22T13:03:59.310Z [INFO] GET /assets/index-DHWJk264.css
+2026-04-22T13:03:59.338Z [INFO] GET /favicon.svg
+2026-04-22T13:03:59.339Z [INFO] GET /user
+2026-04-22T13:04:11.002Z [INFO] POST /api/newsposts body={"title":"test","text":"test test test","genre":"Sport","isPrivate":false}
+2026-04-22T13:04:11.041Z [INFO] GET /api/newsposts/2
+2026-04-22T13:04:19.386Z [INFO] GET /api/newsposts/2
+2026-04-22T13:04:22.994Z [INFO] PUT /api/newsposts/2 body={"title":"test","text":"test test test test","genre":"Sport","isPrivate":false}
+2026-04-22T13:04:23.022Z [INFO] GET /api/newsposts/2
+2026-04-22T13:04:24.541Z [INFO] DELETE /api/newsposts/2
+2026-04-22T13:04:24.564Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T13:05:05.621Z [INFO] POST /api/newsposts body={"title":"test","text":"test","genre":"Other","isPrivate":false}
+2026-04-22T13:38:51.063Z [INFO] GET /
+2026-04-22T13:38:51.154Z [INFO] GET /assets/index-Cpqcb9vy.js
+2026-04-22T13:38:51.157Z [INFO] GET /assets/index-DHWJk264.css
+2026-04-22T13:38:51.196Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T13:41:49.032Z [INFO] GET /api/newsposts/1
+2026-04-22T13:41:52.161Z [INFO] DELETE /api/newsposts/1
+2026-04-22T13:41:52.204Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T13:41:53.094Z [INFO] GET /api/newsposts/2
+2026-04-22T13:41:54.411Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T13:41:55.327Z [INFO] GET /api/newsposts/2
+2026-04-22T13:41:56.221Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-22T13:41:58.653Z [INFO] GET /api/newsposts?page=1&size=5
+2026-04-22T13:41:59.256Z [INFO] GET /api/newsposts?page=2&size=5
+2026-04-22T13:41:59.619Z [INFO] GET /api/newsposts?page=3&size=5
+2026-04-22T13:42:01.047Z [INFO] GET /api/newsposts?page=2&size=5
+2026-04-22T13:42:01.199Z [INFO] GET /api/newsposts/16
+2026-04-22T13:42:02.786Z [INFO] GET /api/newsposts?page=0&size=5

@@ -1,0 +1,91 @@
+2026-04-19T14:17:49.142Z [INFO] GET /news/1
+2026-04-19T14:17:49.187Z [INFO] GET /assets/index-B61XioaB.js
+2026-04-19T14:17:49.193Z [INFO] GET /assets/index-DHWJk264.css
+2026-04-19T14:17:49.223Z [INFO] GET /api/newsposts/1
+2026-04-19T14:18:40.489Z [INFO] POST /auth/register body={"email":"venya96@gmail.com","password":"qwerty123","confirmPassword":"qwerty1231"}
+2026-04-19T14:18:40.489Z [WARN] ValidationError: Passwords do not match
+2026-04-19T14:18:43.595Z [INFO] POST /auth/register body={"email":"venya96@gmail.com","password":"qwerty123","confirmPassword":"qwerty123"}
+2026-04-19T14:18:43.607Z [INFO] GET /user
+2026-04-19T14:19:07.244Z [INFO] DELETE /api/newsposts/1
+2026-04-19T14:19:07.268Z [INFO] GET /api/newsposts?page=0&size=5
+2026-04-19T14:19:17.984Z [INFO] POST /auth/login body={"email":"venya96@gmail.com","password":"qwerty123"}
+2026-04-19T14:19:17.997Z [INFO] GET /user
+2026-04-19T14:19:22.896Z [INFO] POST /auth/login body={"email":"venya96@gmail.com1","password":"qwerty123"}
+2026-04-19T14:19:22.897Z [WARN] ValidationError: Invalid email or password
+2026-04-19T14:19:31.397Z [INFO] POST /auth/login body={"email":"venya961@gmail.com","password":"qwerty123"}
+2026-04-19T14:19:31.398Z [WARN] ValidationError: Invalid email or password
+2026-04-19T14:19:37.866Z [INFO] POST /auth/login body={"email":"venya96@gmail.com","password":"qwerty123"}
+2026-04-19T14:19:37.875Z [INFO] GET /user
+2026-04-19T14:19:45.675Z [INFO] POST /auth/register body={"email":"venya96@gmail.com","password":"qwerty123","confirmPassword":"qwerty123"}
+2026-04-19T14:19:45.676Z [WARN] ValidationError: User with this email already exists
+2026-04-19T14:19:52.333Z [INFO] POST /auth/register body={"email":"venya961@gmail.com","password":"qwerty123","confirmPassword":"qwerty123"}
+2026-04-19T14:19:52.341Z [INFO] GET /user
+2026-04-19T14:54:39.399Z [INFO] POST /auth/register body={"email":"user1776610479272@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T14:59:59.298Z [INFO] POST / body={"email":"user1776610799213@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:00:41.909Z [INFO] POST / body={"email":"user1776610841803@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:00:57.622Z [INFO] POST /auth/register body={"email":"user1776610857525@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:09:07.732Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:12:01.908Z [INFO] GET /auth/user
+2026-04-19T15:14:04.902Z [INFO] GET /user
+2026-04-19T15:15:01.448Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:17:02.200Z [INFO] GET /user
+2026-04-19T15:17:07.768Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:17:33.176Z [INFO] GET /user
+2026-04-19T15:17:58.683Z [INFO] GET /user
+2026-04-19T15:18:09.724Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:18:24.422Z [INFO] GET /user
+2026-04-19T15:19:06.588Z [INFO] GET /user
+2026-04-19T15:19:50.027Z [INFO] GET /user
+2026-04-19T15:21:47.647Z [INFO] GET /user
+2026-04-19T15:22:42.141Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:22:44.813Z [INFO] GET /user
+2026-04-19T15:23:32.435Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:25:41.511Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:25:43.509Z [INFO] GET /user
+2026-04-19T15:26:56.121Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:27:54.900Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:28:07.722Z [INFO] GET /user
+2026-04-19T15:30:05.388Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:31:08.380Z [INFO] POST /auth/login body={"email":"user1776610857525@test.com","password":"{{userPassword}}"}
+2026-04-19T15:31:11.529Z [INFO] GET /user
+2026-04-19T15:31:51.897Z [INFO] GET /user
+2026-04-19T15:33:21.514Z [INFO] GET /user
+2026-04-19T15:36:01.473Z [INFO] POST /api/newsposts body={"title":"Postman test","text":"Created via Postman","genre":"Sport","isPrivate":false}
+2026-04-19T15:38:07.102Z [INFO] PUT /api/newsposts/4 body={"title":"Updated via Postman","genre":"Business"}
+2026-04-19T15:39:18.225Z [INFO] DELETE /api/newsposts/4
+2026-04-19T15:40:12.012Z [INFO] GET /api/newsposts?page=0&size=10
+2026-04-19T15:41:02.068Z [INFO] POST /auth/register body={"email":"user1776613261936@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:41:04.479Z [INFO] POST /auth/login body={"email":"user1776613261936@test.com","password":"{{userPassword}}"}
+2026-04-19T15:41:06.466Z [INFO] GET /user
+2026-04-19T15:41:08.847Z [INFO] POST /api/newsposts body={"title":"Postman test","text":"Created via Postman","genre":"Sport","isPrivate":false}
+2026-04-19T15:41:11.525Z [INFO] PUT /api/newsposts/4 body={"title":"Updated via Postman","genre":"Business"}
+2026-04-19T15:41:15.087Z [INFO] DELETE /api/newsposts/4
+2026-04-19T15:41:33.869Z [INFO] GET /api/newsposts?page=0&size=10
+2026-04-19T15:44:24.197Z [INFO] POST /auth/login body={"email":"user1776613464109@test.com","password":"{{userPassword}}"}
+2026-04-19T15:44:24.199Z [WARN] ValidationError: Invalid email or password
+2026-04-19T15:44:24.328Z [INFO] GET /user
+2026-04-19T15:44:24.356Z [INFO] POST /api/newsposts body={"title":"Postman test","text":"Created via Postman","genre":"Sport","isPrivate":false}
+2026-04-19T15:44:24.463Z [INFO] PUT /api/newsposts/4 body={"title":"Updated via Postman","genre":"Business"}
+2026-04-19T15:44:24.523Z [INFO] DELETE /api/newsposts/4
+2026-04-19T15:44:24.562Z [INFO] GET /api/newsposts?page=0&size=10
+2026-04-19T15:46:32.238Z [INFO] POST /auth/register body={"email":"user1776613592172@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:46:32.523Z [INFO] POST /auth/login body={"email":"user1776613592172@test.com","password":"{{userPassword}}"}
+2026-04-19T15:46:32.630Z [INFO] GET /user
+2026-04-19T15:46:32.653Z [INFO] POST /api/newsposts body={"title":"Postman test","text":"Created via Postman","genre":"Sport","isPrivate":false}
+2026-04-19T15:46:32.756Z [INFO] PUT /api/newsposts/4 body={"title":"Updated via Postman","genre":"Business"}
+2026-04-19T15:46:32.789Z [INFO] DELETE /api/newsposts/4
+2026-04-19T15:46:32.821Z [INFO] GET /api/newsposts?page=0&size=10
+2026-04-19T15:48:03.137Z [INFO] POST /auth/register body={"email":"user1776613683065@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:48:03.271Z [INFO] POST /auth/login body={"email":"user1776613683065@test.com","password":"{{userPassword}}"}
+2026-04-19T15:48:03.357Z [INFO] GET /user
+2026-04-19T15:48:03.398Z [INFO] POST /api/newsposts body={"title":"Postman test","text":"Created via Postman","genre":"Sport","isPrivate":false}
+2026-04-19T15:48:03.591Z [INFO] PUT /api/newsposts/4 body={"title":"Updated via Postman","genre":"Business"}
+2026-04-19T15:48:03.645Z [INFO] DELETE /api/newsposts/4
+2026-04-19T15:48:03.681Z [INFO] GET /api/newsposts?page=0&size=10
+2026-04-19T15:48:41.452Z [INFO] POST /auth/register body={"email":"user1776613721262@test.com","password":"{{userPassword}}","confirmPassword":"{{userPassword}}"}
+2026-04-19T15:48:41.584Z [INFO] POST /auth/login body={"email":"user1776613721262@test.com","password":"{{userPassword}}"}
+2026-04-19T15:48:41.676Z [INFO] GET /user
+2026-04-19T15:48:41.697Z [INFO] POST /api/newsposts body={"title":"Postman test","text":"Created via Postman","genre":"Sport","isPrivate":false}
+2026-04-19T15:48:41.873Z [INFO] PUT /api/newsposts/4 body={"title":"Updated via Postman","genre":"Business"}
+2026-04-19T15:48:42.013Z [INFO] DELETE /api/newsposts/4
+2026-04-19T15:48:42.130Z [INFO] GET /api/newsposts?page=0&size=10

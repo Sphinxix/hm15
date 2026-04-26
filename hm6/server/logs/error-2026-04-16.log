@@ -1,0 +1,24 @@
+2026-04-16T13:21:37.036Z [ERROR] TypeError: newspostsService.throwDemoError is not a function
+TypeError: newspostsService.throwDemoError is not a function
+    at /Users/zbey/Desktop/NodeJs/hm6/server/src/index.ts:71:22
+    at Layer.handle [as handle_request] (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/index.js:346:12)
+    at next (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/index.js:280:10)
+    at requestLogger (/Users/zbey/Desktop/NodeJs/hm6/server/src/middlewares/requestLogger.ts:11:3)
+    at Layer.handle [as handle_request] (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/layer.js:95:5)
+2026-04-16T13:23:48.801Z [ERROR] NewspostsServiceError: Demo NewspostsServiceError
+NewspostsServiceError: Demo NewspostsServiceError
+    at NewspostsService.throwDemoError (/Users/zbey/Desktop/NodeJs/hm6/server/src/services/NewspostsService.ts:59:11)
+    at /Users/zbey/Desktop/NodeJs/hm6/server/src/index.ts:71:22
+    at Layer.handle [as handle_request] (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/index.js:346:12)
+    at next (/Users/zbey/Desktop/NodeJs/hm6/server/node_modules/express/lib/router/index.js:280:10)
+    at requestLogger (/Users/zbey/Desktop/NodeJs/hm6/server/src/middlewares/requestLogger.ts:11:3)
